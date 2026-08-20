@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#041E42">
+<title>Personalised Support Navigator | TAYA-STEPS</title>
+<meta name="description" content="A decision aid that helps a young person aged 12 to 15 and their parent or carer find which of the early anxiety support arrangements a service can actually provide best matches what matters to them.">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#navStep">Skip to the current step</a>
+
+<div class="pillars" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<header class="nav-header">
+  <div class="nav-shell nav-header__inner">
+    <span class="nav-header__title">
+      <b>Personalised Support Navigator</b>
+      <span>Part of TAYA-STEPS. For young people aged 12 to 15 and their parent or carer.</span>
+    </span>
+    <a class="btn btn--secondary btn--small" href="index.html">Service planning tool</a>
+  </div>
+</header>
+
+<div class="stepper">
+  <div class="nav-shell">
+    <div class="stepper__bar" id="stepBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Progress through the Navigator">
+      <span class="stepper__fill" id="stepFill" style="width:0%"></span>
+    </div>
+    <p class="stepper__meta"><span id="stepNow">Before we start</span><span id="stepCount">Step 1 of 12</span></p>
+  </div>
+</div>
+
+<div class="notice-strip">
+  <div class="nav-shell">
+    <p><strong>Prototype.</strong> This tool does not diagnose anxiety and does not decide what care anyone needs. Preference figures come from simulated data and are not research findings. If you need help now, call Kids Helpline on 1800 55 1800 or Lifeline on 13 11 14. In an emergency call 000.</p>
+  </div>
+</div>
+
+<main class="nav-step">
+  <div class="nav-shell" id="navStep"></div>
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="nav-shell">
+    <div class="footer-grid">
+      <div>
+        <h2>About the Navigator</h2>
+        <p>The individual-facing part of TAYA-STEPS. It clarifies what matters to a young person and their parent or carer, and shows which of the arrangements a service can actually provide fit best. It supports a decision made with a practitioner. It does not make that decision.</p>
+      </div>
+      <div>
+        <h2>If you need help now</h2>
+        <ul>
+          <li>Kids Helpline 1800 55 1800</li>
+          <li>Lifeline 13 11 14</li>
+          <li>13YARN 13 92 76</li>
+          <li>In an emergency, call 000</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Your privacy</h2>
+        <p>Everything you enter stays in this browser. Nothing is sent anywhere and nothing is saved once you close the page. Closing the tab clears it.</p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <p>The University of Newcastle acknowledges the traditional custodians of the lands within our footprint areas: Awabakal, Darkinjung, Biripai, Worimi, Wonnarua and Eora Nations. We pay respect to the wisdom of Elders past and present.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/navigator-model.js"></script>
+<script src="assets/js/navigator-engine.js"></script>
+<script src="assets/js/docx.js"></script>
+<script src="assets/js/navigator-ui.js"></script>
+</body>
+</html>
